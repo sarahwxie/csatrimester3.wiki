@@ -37,6 +37,25 @@ Data Structures
     * a linked list has data ( could be strings, ints, etc. )
 
 # week 2
+Calculator using Stacks, ArrayLists:
+* Calculator Theory:
+     * Reverse Polish Notation is standard calculator method
+     * creates a function tokensToReversePolishNotation
+
+```
+// Takes tokens and converts to Reverse Polish Notation (RPN), this is one where the operator follows its operands.
+    private void tokensToReversePolishNotation () {
+        // contains final list of tokens in RPN
+        this.reverse_polish = new ArrayList<>();
+```
+
+* Other key calculator parts:
+    * given driver, defined data structures, defined symbols
+    * Test functions
+    * Create a calculator class
+    * Tokenizer changes string expression into tokens 
+    * write the final methods for calculation, capture attributes, establish a toString
+
 # week 3
 # week 4
 # week 5
